@@ -31,6 +31,3 @@ build/
 
 ### VS Code ###
 .vscode/
-
-### Images ###
-src/main/resources/static/images/
